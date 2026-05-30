@@ -10,6 +10,7 @@
 .inside_payment,
 .inside_review,
 .inside_place-order {
+    background-color: #2563eb;
     align-items: center;
     justify-content: center;
     display: flex;
