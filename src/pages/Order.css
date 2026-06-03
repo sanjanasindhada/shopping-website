@@ -1,0 +1,65 @@
+.order_details {
+    border: 1px solid #eee;
+    height: auto;
+    width: 500px;
+    border-radius: 10px;
+    background-color: #fffcfc;
+    margin: 20px auto;
+}
+
+.order {
+    display: flex;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+.order_info {
+    text-align: center;
+}
+
+.order_info h1 {
+    font-size: 30px;
+    font-size: bold;
+}
+
+.order_info p {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.order-id {
+    margin: 20px auto;
+    justify-content: center;
+    height: 100px;
+    width: 220px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid rgb(188, 187, 187);
+    background-color: #eaeaea;
+}
+
+.order-id p {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.deliveryDate {
+    text-align: center;
+}
+
+.deliveryDate p {
+    margin-top: 10px;
+}
+
+.deliveryDate button {
+    background-color: #2563eb;
+    border: none;
+    padding: 15px;
+    margin: 10px;
+    width: 250px;
+    border-radius: 10px;
+    color: white;
+    font-weight: 500;
+}

@@ -8,10 +8,7 @@ import "./Cart.css";
 export default function Cart() {
     const navigate = useNavigate();
     const { cartItem, removeFromCart, updateQuantity, size, updateSize } = useContext(ShopContext);
-    // console.log(cartItem);
-    // const hasItems = all_product.some(
-    //     (product) => cartItem[cartId]?.quantity > 0
-    // );
+    
     const hasItems =
         Object.keys(cartItem).length > 0;
     let subtotal = 0;
@@ -20,8 +17,7 @@ export default function Cart() {
         const product = all_product.find((p) => p.id === productId);
         if (!product) return null;
         subtotal += product.new_price * item.quantity;
-    })
-
+    });
     return (
         <div style={{ marginTop: "50px" }}>
             {
@@ -60,6 +56,8 @@ export default function Cart() {
                                         const productId = Number(cartId.split("_")[0]);
                                         const product = all_product.find((p) => p.id === productId
                                         );
+                                        localStorage.setItem("cartItem", JSON.stringify(cartItem));
+                                        if (!product) return null;
                                         return (
                                             <tr className='product_card' key={cartId}
                                                 style={{
@@ -130,7 +128,17 @@ export default function Cart() {
                                 <h3>Total</h3>
                                 <h3>${subtotal}</h3>
                             </div>
-                            <button className='proceed-btn' onClick={() => navigate('/shipping')}>
+                            <button className='proceed-btn' onClick={() => {
+                                // console.log("Saving subtotal:", subtotal);
+                                // localStorage.setItem("subtotal", JSON.stringify(subtotal));
+
+                                // console.log(
+                                //     "Saved value:",
+                                //     localStorage.getItem("subtotal")
+                                // );
+                                localStorage.setItem("subtotal", JSON.stringify(subtotal));
+                                navigate('/shipping')
+                            }}>
                                 PROCEED TO CHECKOUT
                             </button>
                         </div>

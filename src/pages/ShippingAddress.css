@@ -2,20 +2,6 @@
     width: 80%;
     margin: 40px auto;
 }
-
-.checkout-steps {
-    display: flex;
-    justify-content: center;
-    gap: 60px;
-    margin-bottom: 40px;
-    font-weight: 500;
-}
-
-.active-step {
-    color: #2563eb;
-    font-weight: bold;
-}
-
 .shipping-card {
     background: #fff;
     border: 1px solid #e5e7eb;

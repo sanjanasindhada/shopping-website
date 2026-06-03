@@ -1,16 +1,14 @@
 .checkout-steps {
     display: flex;
+    align-items: center;
     justify-content: center;
-    gap: 60px;
-    margin-bottom: 40px;
-    font-weight: 500;
+    gap: 0px;
 }
 
 .inside_shipping,
 .inside_payment,
 .inside_review,
 .inside_place-order {
-    background-color: #2563eb;
     align-items: center;
     justify-content: center;
     display: flex;
@@ -18,4 +16,52 @@
     width: 50px;
     border: 1px solid black;
     border-radius: 100%;
+}
+
+.step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    width: 70px;
+    min-height: 90px;
+}
+
+.step-line {
+    width: 50px;
+    height: 3px;
+    background: grey;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin-bottom: 25px;
+}
+
+.active-line {
+    background: #2563eb;
+}
+
+.step.active .inside_shipping,
+.step.active .inside_payment,
+.step.active .inside_review,
+.step.active .inside_place-order {
+    background: #2563eb;
+    border-color: #2563eb;
+}
+
+.tick {
+    background: none;
+    font-size: 24px;
+    font-weight: bold;
+    color: #2563eb
+}
+
+.completed {
+    background: white !important;
+    border: 2px solid #2563eb;
+}
+.completed .tick{
+    color: #2563eb;
+    font-size: 24px;
+    font-weight: bold;
 }

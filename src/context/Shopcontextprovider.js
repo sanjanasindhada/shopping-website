@@ -153,7 +153,8 @@ export default function Shopcontextprovider(props) {
         updateSize,
         whishlist,
         setWhishlist,
-        addToWhishlist
+        addToWhishlist,
+        setCartItem
     }
     return (
         <div>

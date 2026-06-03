@@ -16,6 +16,9 @@ import LoginPage from './pages/LoginPage';
 import Profile from './pages/Profile';
 import Whishlist from './component/navbar/Whishlist';
 import ShippingAddress from './pages/ShippingAddress';
+import Payment from './pages/Payment';
+import Review from './pages/Review';
+import Order from './pages/Order';
 export default function App() {
   const router = createBrowserRouter([
     {
@@ -57,6 +60,18 @@ export default function App() {
         {
           path: "shipping",
           element: <ShippingAddress />
+        },
+        {
+          path: "payment",
+          element: <Payment />
+        },
+        {
+          path: "review",
+          element: <Review />
+        },
+        {
+          path: "order",
+          element: <Order />
         }
       ]
     }
